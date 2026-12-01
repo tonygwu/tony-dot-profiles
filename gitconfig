@@ -1,0 +1,22 @@
+# Git aliases that forgive common typos. install.sh adds this file to the
+# global git config with include.path. The aliases here win over any alias
+# with the same name; nothing else changes.
+[alias]
+	chekcout = checkout
+	checkuot = checkout
+	checout = checkout
+	checkotu = checkout
+	chekcotu = checkout
+	cehckout = checkout
+	checkou = checkout
+	co = checkout
+	s = status
+	tatus = status
+	tstatus = status
+	staus = status
+	stauts = status
+	tlog = log
+	bramch = branch
+	rebaes = rebase
+	rebae = rebase
+	dd = add
